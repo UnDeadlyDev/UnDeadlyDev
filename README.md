@@ -4,7 +4,7 @@
 # MY INFO
 <p align="center">CEO at <a href="https://discord.com/invite/Yqgbbr8yTD">UnDeadlyDev's Helper Group</a>
 
-<p align="center">Contact me on Discord: <b>UnDeadlyDev</b></p>
+<p align="center">Contact me on Discord: <b>UnDeadlyMeh</b></p>
 
 <a href="https://github.com/UnDeadlyDev">
   <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=undeadlydev&show_icons=true&include_all_commits=false&theme=synthwave&count_private=true" alt="UnDeadlyDev's github stats" />
