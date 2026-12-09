@@ -20,7 +20,7 @@
 
 <p><strong>Experience:</strong></p>
 <ul>
-  Ceo & Developer @ <a href="https://tienda.ravenwood.com"></a>(RavenWood Network) </li>
+  Ceo & Developer @ <a href="https://tienda.ravenwoods.com"></a>(RavenWoods Network) </li>
 </ul>
 
 <div align="center">
